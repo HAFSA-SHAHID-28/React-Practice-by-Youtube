@@ -1,14 +1,16 @@
-import React from 'react'
+import React from 'react';
 
 function Alert(props) {
-    return (
-        <div class="alert alert-warning alert-dismissible fade show" role="alert">
-           <strong>{props.alert}</strong>
-            <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-                <span aria-hidden="true">&times;</span>
-            </button>
-        </div>
-    )
+    const capitalize = (word) => {
+        const lower = word.toLowerCase();
+        return lower.charAt(0).toUpperCase() + lower.slice(1);
+    }
+  return (
+    props.alert && <div className={`alert theme-${props.alert.type} fade show d-flex justify-content-between align-items-center`} role="alert">
+       <strong>{capitalize(props.alert.type)}</strong>: {props.alert.msg}
+     
+    </div>
+  );
 }
 
-export default Alert
+export default Alert;
