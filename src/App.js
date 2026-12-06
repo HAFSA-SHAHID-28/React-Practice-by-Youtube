@@ -26,10 +26,15 @@ const showAlert = (message, type) => {
  const toggleMode = () => {
   if (mode === 'light'){
     setMode('dark')
+    document.body.style.backgroundColor = '#2c2c2c'
      showAlert("Dark mode is activated", "success")
+     document.title = 'TextUtils - Dark Mode'
   } else {
     setMode('light')
+    document.body.style.backgroundColor = '#fff0f0'
      showAlert("Light mode is activated", "success")
+      document.title = 'TextUtils - Light Mode'
+
   }
 
  
