@@ -9,6 +9,7 @@ export default function TextForm(props) {
         // console.log("Button was clicked" + text);
         let newText = text.toUpperCase();
         setText(newText)
+
         props.showAlert && props.showAlert("Converted to Uppercase!", "success");
         
     }
@@ -35,6 +36,7 @@ export default function TextForm(props) {
         let newText = "";
         setText(newText)
         
+         props.showAlert && props.showAlert("Clear!", "success");
     }
 
     const handleOnChange = (e) => {
