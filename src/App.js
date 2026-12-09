@@ -28,7 +28,13 @@ const showAlert = (message, type) => {
     setMode('dark')
     document.body.style.backgroundColor = '#2c2c2c'
      showAlert("Dark mode is activated", "success")
-     document.title = 'TextUtils - Dark Mode'
+     document.title = 'TextUtils - Dark Mode';
+     setInterval(() => {
+      document.title = 'TextUtils is Amazing';
+     }, 2000);
+     setInterval(() => {
+      document.title = 'TextUtils now';
+     }, 1500);
   } else {
     setMode('light')
     document.body.style.backgroundColor = '#fff0f0'
