@@ -62,7 +62,7 @@ function App() {
             />
           </Routes>
 
-
+    {/* ye router men daal dia h */}
           {/* <About /> */}
 
         </div>
